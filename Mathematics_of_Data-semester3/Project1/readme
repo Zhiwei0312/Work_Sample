@@ -1,0 +1,11 @@
+project 1:
+
+GAN:
+- train a basic GAN network and observe its behavior
+- run the code by: python3 train.py
+- main self-writen files: .\src\variables.py  .\src\trainer.py
+
+optimizer:
+- write different optimization algorithms for optimizing a neural network for digit classification
+- run the code by: python3 main.py
+- main self-writen files: .\pytorch\optimizers.py

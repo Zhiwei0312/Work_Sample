@@ -1,0 +1,5 @@
+authors:
+- the classfication work was complemeted by three persons
+  - I wrote the first version of the codes, and my teammates did modifications regarding the way the methods were implemented (difference between implementations.py and implementations_custom.py), and cleaned the code. 
+  - run.py and proj1_helpers provided by the course
+  project availabel in github.https://github.com/Huang-Zhiwei?tab=repositories

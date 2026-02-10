@@ -1,0 +1,27 @@
+Higgs Boson Prediction Model Proposal
+Project 1 - CS-433 Machine Learning, EPFL
+
+Read the report
+
+Authors
+Valentin Oliver Loftsson,
+Zhiwei Huang, 
+Shijun Yin
+
+Code Architecture
+
+-scripts/ directory contains all code for the project.
+-project1.ipynb is the Jupyter Notebook file that includes our main analysis and model development.
+-implementations.py provides all function implementations of selected machine learning methods we were asked to implement.
+-implementations_custom.py provides custom method implementations.
+-helpers.py includes various helper functions for model training, such as cost functions, gradient functions, and more.
+-proj1_helpers.py includes given helper functions.
+-plots.py includes functions for visualization.
+-feature_processing.py includes code used for feature processing.
+
+Reproduce the results
+Make sure you have all the training and test data under scripts/data/.
+
+Then run the run.py script:
+
+$ python [path-to-file]/run.py

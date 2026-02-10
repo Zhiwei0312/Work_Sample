@@ -1,0 +1,15 @@
+Project 2:
+
+exercise 1:
+- ISTA/FISTA and stochastic alagorithms implementation for digit classifiers
+- main self writen files: Project2\algorithms.py     \Project2\operators.py
+- run the code:
+      cd exercise1
+      python main.py
+
+exericse 2:
+- optimization algorithms implementation and l2,TV regularization implementation for image reconstruction
+- main self writen files:  Project2\exercise2\inpainting.py  .\exercise2\operators.py
+- run the code:
+      cd exercise2
+      python inpainting.py
